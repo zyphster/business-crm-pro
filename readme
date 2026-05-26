@@ -1,0 +1,26 @@
+# Business CRM Pro
+
+A modern business CRM system built with Next.js for managing customers, leads, dashboard analytics, and business operations.
+
+## Features
+
+- User Authentication
+- Dashboard Analytics
+- Lead Management
+- Customer Tracking
+- Responsive UI
+- Modern Next.js Setup
+- Fast Performance
+
+## Tech Stack
+
+- Next.js
+- React.js
+- Tailwind CSS
+- Node.js
+
+## Installation
+
+```bash
+npm install
+npm run dev
